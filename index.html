@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asima Yaseen | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b0b14;
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    background: #151523;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    max-width: 1100px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #a855f7;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav ul a {
+    color: #ddd;
+    text-decoration: none;
+}
+
+nav ul a:hover {
+    color: #c084fc;
+}
+
+#menuBtn {
+    display: none;
+    color: white;
+    background: none;
+    border: none;
+    font-size: 25px;
+}
+
+.hero {
+    min-height: 550px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin: 15px 0;
+}
+
+.hero h1 span,
+section h2 span {
+    color: #c084fc;
+}
+
+.hero h2 {
+    color: #aaa;
+}
+
+.hero p {
+    color: #aaa;
+    margin: 15px 0 25px;
+}
+
+.tag {
+    color: #c084fc !important;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background: linear-gradient(90deg,#9333ea,#db2777);
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    margin: 5px;
+}
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+.circle {
+    width: 230px;
+    height: 230px;
+    min-width: 230px;
+    border: 3px solid #a855f7;
+    border-radius: 50%;
+    background: #21152e;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 40px #a855f755;
+}
+
+.circle h1 {
+    font-size: 65px;
+    color: #c084fc;
+}
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 75px 25px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 35px;
+    margin: 10px 0 35px;
+}
+
+.card {
+    background: #151523;
+    border: 1px solid #29293b;
+    border-radius: 14px;
+    padding: 30px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #a855f7;
+    transform: translateY(-5px);
+}
+
+.card p {
+    color: #aaa;
+    margin-top: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.tech {
+    display: inline-block;
+    color: #c084fc;
+    margin-top: 15px;
+}
+
+footer {
+    background: #151523;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+}
+
+@media(max-width:768px) {
+    #menuBtn {
+        display: block;
+        cursor: pointer;
+    }
+
+    nav ul {
+        display: none;
+        position: absolute;
+        top: 65px;
+        left: 0;
+        width: 100%;
+        background: #151523;
+        padding: 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .circle {
+        width: 190px;
+        height: 190px;
+        min-width: 190px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+    <a href="#home" class="logo">Asima<span>.</span></a>
+
+    <button id="menuBtn" aria-label="Toggle menu"
+    aria-expanded="false">☰</button>
+
+    <ul id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+</header>
+
+<!-- HOME -->
+<div class="hero" id="home">
+    <div class="hero-content">
+        <p class="tag">WELCOME TO MY PORTFOLIO</p>
+
+        <h1>Hi, I'm <span>Asima Yaseen</span></h1>
+
+        <h2>Student & Web Developer</h2>
+
+        <p>
+        I am a passionate student learning web development.
+        I love creating beautiful and responsive websites.
+        My goal is to become a professional web developer.
+        </p>
+
+        <a href="#projects" class="btn">View My Projects</a>
+        <a href="#contact" class="btn">Contact Me</a>
+    </div>
+
+    <div class="circle">
+        <h1>AY</h1>
+        <p>Creative Developer</p>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+    <p class="tag">GET TO KNOW ME</p>
+    <h2>About <span>Me</span></h2>
+
+    <div class="card">
+        <h3>Who Am I?</h3>
+        <p>
+        Hello! My name is Asima Yaseen.
+        I am a student and an aspiring web developer.
+        I enjoy learning new technologies and creating websites.
+        I want to improve my skills and build creative projects.
+        </p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <p class="tag">WHAT I AM LEARNING</p>
+    <h2>My <span>Skills</span></h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>HTML</h3>
+            <p>Website Structure</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <p>Website Styling</p>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <p>Website Interactivity</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <p class="tag">MY RECENT WORK</p>
+    <h2>My <span>Projects</span></h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>01. Personal Portfolio</h3>
+            <p>
+            A responsive personal portfolio website
+            created using HTML, CSS and JavaScript.
+            </p>
+            <span class="tech">HTML • CSS • JS</span>
+        </div>
+
+        <div class="card">
+            <h3>02. Simple Calculator</h3>
+            <p>
+            A calculator project designed to perform
+            basic mathematical operations.
+            </p>
+            <span class="tech">HTML • CSS • JS</span>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <p class="tag">LET'S CONNECT</p>
+    <h2>Contact <span>Me</span></h2>
+
+    <div class="card">
+        <h3>Have a project in mind?</h3>
+        <p>Let's connect and learn together!</p>
+
+        <a href="mailto:your-email@example.com"
+        class="btn">Send Me an Email</a>
+    </div>
+</section>
+
+<footer>
+    <p>© <span id="year"></span> Asima Yaseen | Made with ❤️</p>
+</footer>
+
+<script>
+// Mobile Menu
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", function() {
+    navLinks.classList.toggle("active");
+
+    const open = navLinks.classList.contains("active");
+
+    menuBtn.textContent = open ? "✕" : "☰";
+    menuBtn.setAttribute("aria-expanded", open);
+});
+
+// Close menu after clicking links
+document.querySelectorAll("#navLinks a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("active");
+        menuBtn.textContent = "☰";
+        menuBtn.setAttribute("aria-expanded", "false");
+    });
+});
+
+// Automatic year
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+console.log("Welcome to Asima's Portfolio!");
+</script>
+
+</body>
+</html>
