@@ -1,397 +1,504 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Asima Yaseen | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-    scroll-behavior: smooth;
-}
+    <title>Asima Yaseen | Portfolio</title>
 
-body {
-    font-family: Arial, sans-serif;
-    background: #0b0b14;
-    color: white;
-    line-height: 1.7;
-}
+    <style>
 
-header {
-    background: #151523;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-}
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b1020;
+            color: white;
+        }
 
-nav {
-    max-width: 1100px;
-    margin: auto;
-    padding: 18px 25px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
+        html {
+            scroll-behavior: smooth;
+        }
 
-.logo {
-    font-size: 27px;
-    font-weight: bold;
-    color: white;
-    text-decoration: none;
-}
+        /* Header */
 
-.logo span {
-    color: #a855f7;
-}
+        header {
+            background: #10182c;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
 
-nav ul {
-    display: flex;
-    gap: 25px;
-    list-style: none;
-}
+        header h2 {
+            margin: 0;
+        }
 
-nav ul a {
-    color: #ddd;
-    text-decoration: none;
-}
+        header span {
+            color: #65d6c0;
+        }
 
-nav ul a:hover {
-    color: #c084fc;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 15px;
+        }
 
-#menuBtn {
-    display: none;
-    color: white;
-    background: none;
-    border: none;
-    font-size: 25px;
-}
+        nav a:hover {
+            color: #65d6c0;
+        }
 
-.hero {
-    min-height: 550px;
-    max-width: 1100px;
-    margin: auto;
-    padding: 70px 25px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 30px;
-}
+        /* Home */
 
-.hero-content {
-    max-width: 650px;
-}
+        #home {
+            padding: 80px 10%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+        }
 
-.hero h1 {
-    font-size: 45px;
-    margin: 15px 0;
-}
+        .home-text {
+            max-width: 600px;
+        }
 
-.hero h1 span,
-section h2 span {
-    color: #c084fc;
-}
+        .small-text {
+            color: #65d6c0;
+            letter-spacing: 2px;
+        }
 
-.hero h2 {
-    color: #aaa;
-}
+        #home h1 {
+            font-size: 45px;
+        }
 
-.hero p {
-    color: #aaa;
-    margin: 15px 0 25px;
-}
+        #home h1 span {
+            color: #65d6c0;
+        }
 
-.tag {
-    color: #c084fc !important;
-    letter-spacing: 2px;
-    font-size: 12px;
-}
+        #home p {
+            color: #b5bfd0;
+            line-height: 1.8;
+        }
 
-.btn {
-    display: inline-block;
-    padding: 12px 20px;
-    background: linear-gradient(90deg,#9333ea,#db2777);
-    color: white;
-    text-decoration: none;
-    border-radius: 7px;
-    margin: 5px;
-}
+        .profile-card {
+            background: #151e34;
+            border: 1px solid #293650;
+            padding: 35px;
+            border-radius: 12px;
+            text-align: center;
+        }
 
-.btn:hover {
-    opacity: 0.8;
-}
+        .profile-card h1 {
+            font-size: 75px;
+            color: #65d6c0;
+            margin: 10px;
+        }
 
-.circle {
-    width: 230px;
-    height: 230px;
-    min-width: 230px;
-    border: 3px solid #a855f7;
-    border-radius: 50%;
-    background: #21152e;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    box-shadow: 0 0 40px #a855f755;
-}
+        .button {
+            display: inline-block;
+            background: #65d6c0;
+            color: #0b1020;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 12px;
+        }
 
-.circle h1 {
-    font-size: 65px;
-    color: #c084fc;
-}
+        /* Sections */
 
-section {
-    max-width: 1100px;
-    margin: auto;
-    padding: 75px 25px;
-    text-align: center;
-}
+        section {
+            padding: 60px 10%;
+        }
 
-section h2 {
-    font-size: 35px;
-    margin: 10px 0 35px;
-}
+        .section-title {
+            font-size: 30px;
+        }
 
-.card {
-    background: #151523;
-    border: 1px solid #29293b;
-    border-radius: 14px;
-    padding: 30px;
-    transition: 0.3s;
-}
+        .section-text {
+            color: #b5bfd0;
+            line-height: 1.8;
+        }
 
-.card:hover {
-    border-color: #a855f7;
-    transform: translateY(-5px);
-}
+        #about, #projects {
+            background: #10182c;
+        }
 
-.card p {
-    color: #aaa;
-    margin-top: 10px;
-}
+        /* Skills */
 
-.grid {
-    display: grid;
-    grid-template-columns: repeat(3,1fr);
-    gap: 20px;
-}
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
 
-.tech {
-    display: inline-block;
-    color: #c084fc;
-    margin-top: 15px;
-}
+        .skill {
+            background: #151e34;
+            border: 1px solid #293650;
+            border-radius: 10px;
+            padding: 20px;
+            width: 180px;
+            text-align: center;
+        }
 
-footer {
-    background: #151523;
-    text-align: center;
-    padding: 25px;
-    color: #aaa;
-}
+        .skill img {
+            width: 75px;
+            height: 75px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
 
-@media(max-width:768px) {
-    #menuBtn {
-        display: block;
-        cursor: pointer;
-    }
+        .skill h3 {
+            color: #65d6c0;
+        }
 
-    nav ul {
-        display: none;
-        position: absolute;
-        top: 65px;
-        left: 0;
-        width: 100%;
-        background: #151523;
-        padding: 20px;
-        flex-direction: column;
-        text-align: center;
-    }
+        .skill p {
+            color: #b5bfd0;
+            font-size: 14px;
+        }
 
-    nav ul.active {
-        display: flex;
-    }
+        /* Projects */
 
-    .hero {
-        flex-direction: column-reverse;
-        text-align: center;
-    }
+        .projects-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
 
-    .hero h1 {
-        font-size: 35px;
-    }
+        .project {
+            background: #151e34;
+            border: 1px solid #293650;
+            border-radius: 10px;
+            overflow: hidden;
+            flex: 1;
+            min-width: 230px;
+        }
 
-    .circle {
-        width: 190px;
-        height: 190px;
-        min-width: 190px;
-    }
+        .project img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
 
-    .grid {
-        grid-template-columns: 1fr;
-    }
-}
-</style>
+        .project-info {
+            padding: 20px;
+        }
+
+        .project h3 {
+            color: #65d6c0;
+        }
+
+        .project p {
+            color: #b5bfd0;
+            line-height: 1.6;
+        }
+
+        /* Contact */
+
+        .contact-box {
+            background: #151e34;
+            padding: 20px;
+            border: 1px solid #293650;
+            border-radius: 8px;
+            margin: 15px 0;
+        }
+
+        .contact-box h3 {
+            color: #65d6c0;
+        }
+
+        .contact-box a {
+            color: white;
+            text-decoration: none;
+        }
+
+        /* Footer */
+
+        footer {
+            background: #080d19;
+            text-align: center;
+            padding: 20px;
+            color: #b5bfd0;
+        }
+
+        /* Mobile design */
+
+        @media screen and (max-width: 700px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            #home {
+                flex-direction: column;
+                text-align: center;
+                padding: 50px 7%;
+            }
+
+            #home h1 {
+                font-size: 34px;
+            }
+
+            .profile-card {
+                width: 80%;
+            }
+
+            section {
+                padding: 40px 7%;
+            }
+
+            .skill {
+                width: 100%;
+            }
+
+        }
+
+    </style>
 </head>
 
 <body>
 
-<header>
-<nav>
-    <a href="#home" class="logo">Asima<span>.</span></a>
+    <!-- Header -->
 
-    <button id="menuBtn" aria-label="Toggle menu"
-    aria-expanded="false">☰</button>
+    <header>
 
-    <ul id="navLinks">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
-    </ul>
-</nav>
-</header>
+        <h2>AS<span>.</span></h2>
 
-<!-- HOME -->
-<div class="hero" id="home">
-    <div class="hero-content">
-        <p class="tag">WELCOME TO MY PORTFOLIO</p>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-        <h1>Hi, I'm <span>Asima Yaseen</span></h1>
+    </header>
 
-        <h2>Student & Web Developer</h2>
 
-        <p>
-        I am a passionate student learning web development.
-        I love creating beautiful and responsive websites.
-        My goal is to become a professional web developer.
+    <!-- Home Section -->
+
+    <section id="home">
+
+        <div class="home-text">
+
+            <p class="small-text">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+                Hello, I'm <span>Asima Yaseen</span>
+            </h1>
+
+            <h3>Software Engineering Student</h3>
+
+            <p>
+                I am passionate about technology,
+                programming and web development.
+                I enjoy learning new skills and
+                creating useful digital projects.
+            </p>
+
+            <a href="#projects" class="button">
+                Explore My Work
+            </a>
+
+        </div>
+
+        <div class="profile-card">
+
+            <h1>AY.</h1>
+
+            <h3>Creative Learner</h3>
+
+            <p>Learning Today</p>
+            <p>Building Tomorrow</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+
+    <section id="about">
+
+        <p class="small-text">01 / ABOUT ME</p>
+
+        <h2 class="section-title">About Me</h2>
+
+        <p class="section-text">
+            I am Asima Yaseen, a Software Engineering
+            student interested in technology and programming.
+
+            I enjoy exploring web development, learning
+            new technologies and solving problems.
+
+            My goal is to improve my technical knowledge
+            and become a skilled software developer.
         </p>
 
-        <a href="#projects" class="btn">View My Projects</a>
-        <a href="#contact" class="btn">Contact Me</a>
-    </div>
+    </section>
 
-    <div class="circle">
-        <h1>AY</h1>
-        <p>Creative Developer</p>
-    </div>
-</div>
 
-<!-- ABOUT -->
-<section id="about">
-    <p class="tag">GET TO KNOW ME</p>
-    <h2>About <span>Me</span></h2>
+    <!-- Skills Section -->
 
-    <div class="card">
-        <h3>Who Am I?</h3>
-        <p>
-        Hello! My name is Asima Yaseen.
-        I am a student and an aspiring web developer.
-        I enjoy learning new technologies and creating websites.
-        I want to improve my skills and build creative projects.
+    <section id="skills">
+
+        <p class="small-text">02 / MY SKILLS</p>
+
+        <h2 class="section-title">My Skills</h2>
+
+        <p class="section-text">
+            Technologies and skills I am learning.
         </p>
-    </div>
-</section>
 
-<!-- SKILLS -->
-<section id="skills">
-    <p class="tag">WHAT I AM LEARNING</p>
-    <h2>My <span>Skills</span></h2>
+        <div class="skills-container">
 
-    <div class="grid">
-        <div class="card">
-            <h3>HTML</h3>
-            <p>Website Structure</p>
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML logo">
+                <h3>HTML</h3>
+                <p>Creating website structure.</p>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS logo">
+                <h3>CSS</h3>
+                <p>Designing web pages.</p>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript logo">
+                <h3>JavaScript</h3>
+                <p>Basic programming knowledge.</p>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="C++ logo">
+                <h3>C++</h3>
+                <p>Learning programming concepts.</p>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn-icons-png.flaticon.com/512/2920/2920277.png" alt="Problem solving icon">
+                <h3>Problem Solving</h3>
+                <p>Understanding and solving problems.</p>
+            </div>
+
+            <div class="skill">
+                <img src="https://cdn-icons-png.flaticon.com/512/3659/3659898.png" alt="Video editing icon">
+                <h3>Video Editing</h3>
+                <p>Creating and editing videos.</p>
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>CSS</h3>
-            <p>Website Styling</p>
+    </section>
+
+
+    <!-- Projects Section -->
+
+    <section id="projects">
+
+        <p class="small-text">03 / MY WORK</p>
+
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project">
+
+                <img
+                    src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80"
+                    alt="Restaurant interior">
+
+                <div class="project-info">
+
+                    <h3>Restaurant Management System</h3>
+
+                    <p>
+                        A C++ learning project for managing
+                        restaurant menus and customer bills.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="project">
+
+                <img
+                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+                    alt="Web development workspace">
+
+                <div class="project-info">
+
+                    <h3>Personal Portfolio Website</h3>
+
+                    <p>
+                        A personal website created using
+                        HTML and CSS to introduce my skills
+                        and projects.
+                    </p>
+
+                </div>
+
+            </div>
+
         </div>
 
-        <div class="card">
-            <h3>JavaScript</h3>
-            <p>Website Interactivity</p>
+    </section>
+
+
+    <!-- Contact Section -->
+
+    <section id="contact">
+
+        <p class="small-text">04 / GET IN TOUCH</p>
+
+        <h2 class="section-title">Let's Connect</h2>
+
+        <p class="section-text">
+            Feel free to contact me through email.
+        </p>
+
+        <div class="contact-box">
+
+            <h3>Email Address</h3>
+
+            <a href="mailto:asimayaseen195@gmail.com">
+                asimayaseen195@gmail.com
+            </a>
+
         </div>
-    </div>
-</section>
 
-<!-- PROJECTS -->
-<section id="projects">
-    <p class="tag">MY RECENT WORK</p>
-    <h2>My <span>Projects</span></h2>
+        <div class="contact-box">
 
-    <div class="grid">
-        <div class="card">
-            <h3>01. Personal Portfolio</h3>
-            <p>
-            A responsive personal portfolio website
-            created using HTML, CSS and JavaScript.
-            </p>
-            <span class="tech">HTML • CSS • JS</span>
+            <h3>Phone Number</h3>
+
+            <a href="tel:03039373184">
+                03039373184
+            </a>
+
         </div>
 
-        <div class="card">
-            <h3>02. Simple Calculator</h3>
-            <p>
-            A calculator project designed to perform
-            basic mathematical operations.
-            </p>
-            <span class="tech">HTML • CSS • JS</span>
-        </div>
-    </div>
-</section>
+    </section>
 
-<!-- CONTACT -->
-<section id="contact">
-    <p class="tag">LET'S CONNECT</p>
-    <h2>Contact <span>Me</span></h2>
 
-    <div class="card">
-        <h3>Have a project in mind?</h3>
-        <p>Let's connect and learn together!</p>
+    <!-- Footer -->
 
-        <a href="mailto:your-email@example.com"
-        class="btn">Send Me an Email</a>
-    </div>
-</section>
+    <footer>
 
-<footer>
-    <p>© <span id="year"></span> Asima Yaseen | Made with ❤️</p>
-</footer>
+        <p>© 2026 Asima Yaseen. All Rights Reserved.</p>
 
-<script>
-// Mobile Menu
-const menuBtn = document.getElementById("menuBtn");
-const navLinks = document.getElementById("navLinks");
-
-menuBtn.addEventListener("click", function() {
-    navLinks.classList.toggle("active");
-
-    const open = navLinks.classList.contains("active");
-
-    menuBtn.textContent = open ? "✕" : "☰";
-    menuBtn.setAttribute("aria-expanded", open);
-});
-
-// Close menu after clicking links
-document.querySelectorAll("#navLinks a").forEach(function(link) {
-    link.addEventListener("click", function() {
-        navLinks.classList.remove("active");
-        menuBtn.textContent = "☰";
-        menuBtn.setAttribute("aria-expanded", "false");
-    });
-});
-
-// Automatic year
-document.getElementById("year").textContent =
-new Date().getFullYear();
-
-console.log("Welcome to Asima's Portfolio!");
-</script>
+    </footer>
 
 </body>
 </html>
